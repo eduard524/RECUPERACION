@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block contenido %}<h2>Usuarios</h2>{% for u in usuarios %}{{u.username}} <a href='/usuarios/eliminar/{{u.id}}/'>Eliminar</a><br>{% endfor %}<a href='/usuarios/crear/'>Crear</a>{% endblock %}
